@@ -1,0 +1,138 @@
+body {
+    margin: 0 auto;
+    padding: 3vw;
+    max-width: 800px;
+    background-image: url('$lib/assets/JotNotesBg.svg');
+    background-size: 15%;
+    background-color: rgb(189, 209, 245);
+    font-family: "Caveat Brush";
+}
+
+h1 {
+    color: navy;
+    font-size: 2.5em;
+    border-bottom: 3px dotted navy;
+}
+h3 {
+    color: navy;
+    font-size: 0.7em;
+    font-family: "Madimi One";
+}
+
+.done {
+    transition: all 150ms;
+    color: rgb(169, 166, 179);
+    text-decoration: line-through;
+
+
+}
+
+li {
+    list-style: none;
+    background-color: none;
+    border-bottom: 2px solid rgb(50, 129, 255);
+    border-left: 2px solid rgb(255, 0, 0);
+    color: blue;
+    padding: 0.3em;
+    font-size: 1.1em;
+    transition: all 150ms;
+
+    animation-duration: 0.5s;
+    animation-name: slide-in;
+}
+
+/*When a new task is added to the list, it transitions into the scene*/
+/*https://developer.mozilla.org/en-US/docs/Web/CSS/Guides/Animations/Using*/
+@keyframes slide-in {
+  from {
+    translate: -4vw 0;
+    opacity: 0;
+    border-bottom: 2px solid white;
+  }
+
+  to {
+    translate: 0 0;
+    opacity: 100%;
+    border-bottom: 2px solid rgb(50, 129, 255);
+  }
+}
+
+button {
+    color: rgb(48, 113, 252);
+    outline: none;
+    border-radius: 2em;
+    border-style: none;
+    font-family: "Madimi One";
+    font-size: 1.5em;
+    transition: all 150ms;
+}
+
+button:hover {
+    transition: all 150ms;
+    color: blue;
+}
+.removeTask {
+    font-size: 0.8em;
+    color: red;
+    transition: all 150ms;
+}
+
+.removeTask:hover {
+    background-color: white;
+    color: darkred;
+}
+.todoList {
+    background-color: white;
+    border-radius: 1em;
+    outline: 3px solid rgb(50, 129, 255);
+
+}
+
+
+.bottomPad {
+    padding: 1.5em;
+    border-top: 3px solid rgb(50, 129, 255);
+}
+
+form {
+    display: flex;
+    justify-content: space-between;
+    padding: 1em;
+    border-bottom: 3px solid rgb(50, 129, 255);
+}
+
+ul {
+    margin: 0 auto;
+}
+input {
+    border: none;
+    border-bottom: 3px dashed rgb(166, 166, 166);
+    font-family: "Madimi One";
+    color: rgb(166, 166, 166);
+}
+
+input:focus {
+    outline: none;
+    color: blue;
+}
+
+/*https://dev.to/adbutterfield/custom-styling-checkboxes-the-modern-way-3o42*/
+input[type="checkbox"] {
+  width: 1.5em;
+  height: 1.5em;
+  border: 2px solid rgb(50, 129, 255);
+  border-radius: 2em;
+  appearance: none;
+  background-color: rgb(255, 255, 255);
+  transition: all 150ms;
+}
+
+input[type="checkbox"]:hover {
+    background-color: rgb(175, 255, 196);
+    transition: all 150ms;
+}
+
+input[type="checkbox"]:checked {
+  background-color: rgb(39, 183, 51);
+  border-color: green;
+}
