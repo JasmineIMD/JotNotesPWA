@@ -2,7 +2,7 @@ body {
     margin: 0 auto;
     padding: 3vw;
     max-width: 800px;
-    background-image: url('$lib/assets/JotNotesBg.svg');
+    background-image: url('./lib/assets/JotNotesBg.svg');
     background-size: 15%;
     background-color: rgb(189, 209, 245);
     font-family: "Caveat Brush";
