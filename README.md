@@ -1,3 +1,14 @@
+# My super awesome Personal Web Application: Jot Notes!
+
+Write your notes down. Remove them. Mark them as finished. Wow. So much fun.
+
+
+
+
+
+
+
+
 # sv
 
 Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
